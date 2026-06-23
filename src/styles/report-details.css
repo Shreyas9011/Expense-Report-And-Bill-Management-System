@@ -1,0 +1,463 @@
+/* ===== Report Details Page ===== */
+.report-details {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.report-details__content {
+  display: flex;
+  gap: 24px;
+}
+
+.report-details__main {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Breadcrumb */
+.report-details__breadcrumb {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: var(--gray-500);
+  margin-bottom: 24px;
+  gap: 4px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.report-details__breadcrumb:hover {
+  color: var(--purple-600);
+}
+
+.report-details__breadcrumb-text {
+  margin-left: 4px;
+}
+
+/* Employee Info Bar */
+.report-info-bar {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--gray-200);
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.report-info-bar__left {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.report-info-bar__employee {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.report-info-bar__avatar {
+  width: 40px;
+  height: 40px;
+  background: var(--purple-100);
+  color: var(--purple-700);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.report-info-bar__label {
+  font-size: 12px;
+  color: var(--gray-500);
+}
+
+.report-info-bar__value {
+  font-weight: 500;
+  color: var(--gray-900);
+}
+
+.report-info-bar__actions {
+  display: flex;
+  gap: 12px;
+}
+
+/* Not Found */
+.report-not-found {
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 256px;
+}
+
+.report-not-found__text {
+  color: var(--gray-500);
+  font-size: 18px;
+}
+
+/* Report Title & Amounts */
+.report-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 24px;
+}
+
+.report-title-row__left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.report-title-row__name {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--gray-900);
+}
+
+.report-amounts {
+  display: flex;
+  gap: 32px;
+  text-align: right;
+}
+
+.report-amounts__label {
+  font-size: 12px;
+  color: var(--gray-500);
+}
+
+.report-amounts__total {
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--gray-900);
+}
+
+.report-amounts__approved {
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--gray-900)
+}
+
+/* Toolbar */
+.report-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.report-toolbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.report-toolbar__icon-btn {
+  color: var(--gray-400);
+  padding: 4px;
+  transition: color 0.2s;
+}
+
+.report-toolbar__icon-btn:hover {
+  color: var(--gray-600);
+}
+
+.report-toolbar__search {
+  position: relative;
+}
+
+.report-toolbar__search-input {
+  border: 1px solid var(--gray-300);
+  border-radius: 8px;
+  padding: 8px 40px 8px 16px;
+  font-size: 14px;
+  width: 192px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.report-toolbar__search-input:focus {
+  border-color: var(--purple-400);
+  box-shadow: 0 0 0 1px var(--purple-400);
+}
+
+.report-toolbar__search-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--gray-400);
+}
+
+/* Bills List */
+.bills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.bill-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid var(--gray-200);
+  box-shadow: var(--shadow-sm);
+}
+
+.bill-card__content {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.bill-card__checkbox {
+  width: 16px;
+  height: 16px;
+  margin-top: 4px;
+  accent-color: var(--purple-600);
+  flex-shrink: 0;
+}
+
+/* Upload zone / thumbnail */
+.bill-card__thumbnail {
+  width: 112px;
+  height: 112px;
+  border: 1px dashed var(--gray-300);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gray-50);
+  flex-shrink: 0;
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.bill-card__thumbnail:hover {
+  border-color: var(--purple-400);
+  background: var(--purple-50);
+}
+
+.bill-card__thumbnail-pdf {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: var(--gray-500);
+}
+
+.bill-card__thumbnail-pdf-label {
+  font-size: 10px;
+}
+
+.bill-card__thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.bill-card__thumbnail-placeholder {
+  font-size: 12px;
+  color: var(--gray-400);
+}
+
+/* Bill details grid */
+.bill-card__details {
+  flex: 1;
+  min-width: 0;
+}
+
+.bill-card__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.bill-card__label {
+  font-size: 12px;
+  color: var(--gray-500);
+}
+
+.bill-card__value {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--purple-600);
+}
+
+.bill-card__value--mt {
+  margin-top: 4px;
+}
+
+.bill-card__actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.bill-card__action-btn {
+  padding: 6px 16px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.bill-card__action-btn--reject {
+  border: 1px solid var(--red-400);
+  color: var(--red-500);
+}
+
+.bill-card__action-btn--reject:hover {
+  background: var(--red-100);
+}
+
+.bill-card__action-btn--accept {
+  border: 1px solid var(--green-500);
+  color: var(--green-600);
+}
+
+.bill-card__action-btn--accept:hover {
+  background: var(--green-100);
+}
+
+.bill-card__status {
+  margin-top: 12px;
+}
+
+.bill-card__label--mt {
+  margin-top: 12px;
+}
+
+/* Amount column */
+.bill-card__amount-col {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.bill-card__amount {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--purple-700);
+}
+
+.bill-card__view-link {
+  font-size: 14px;
+  color: var(--purple-600);
+  font-weight: 500;
+  align-self: flex-end;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+
+.bill-card__view-link:hover {
+  text-decoration: underline;
+}
+
+/* Empty state */
+.report-empty {
+  background: #fff;
+  padding: 48px;
+  border-radius: 8px;
+  border: 1px solid var(--gray-200);
+  text-align: center;
+  color: var(--gray-400);
+}
+
+/* Right Sidebar Panel */
+.report-sidebar {
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.report-sidebar__card {
+  background: var(--surface-card-primary, #F6F3FB);
+  border-radius: 8px;
+  padding: 24px;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.report-sidebar__section {
+  margin-bottom: 24px;
+}
+
+.report-sidebar__section:last-child {
+  margin-bottom: 0;
+}
+
+.report-sidebar__label {
+  font-size: 12px;
+  color: var(--gray-500);
+  margin-bottom: 8px;
+}
+
+.report-sidebar__approver {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #FFFFFF;
+  padding: 4px 12px 4px 4px;
+  border-radius: 20px;
+}
+
+.report-sidebar__approver-avatar {
+  width: 28px;
+  height: 28px;
+  background: var(--purple-50);
+  color: var(--purple-700);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.report-sidebar__approver-name {
+  font-size: 14px;
+  color: var(--gray-900);
+}
+
+.report-sidebar__link {
+  color: var(--purple-800);
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: underline;
+  margin-top: 16px;
+  display: block;
+  text-align: left;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.report-sidebar__link:hover {
+  color: var(--purple-700);
+}
+
+.report-sidebar__value {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--gray-900);
+}
+
+.report-sidebar__text {
+  font-size: 14px;
+  color: var(--gray-900);
+}

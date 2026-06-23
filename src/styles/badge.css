@@ -1,0 +1,34 @@
+/* ===== Badge ===== */
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.badge--pending {
+  background: var(--orange-100);
+  color: var(--orange-600);
+}
+
+.badge--approved {
+  background: var(--green-100);
+  color: var(--green-600);
+}
+
+.badge--rejected {
+  background: var(--red-100);
+  color: var(--red-500);
+}
+
+.badge--partially-approved {
+  background: var(--yellow-100);
+  color: var(--yellow-600);
+}
+
+.badge--default {
+  background: var(--gray-100);
+  color: var(--gray-600);
+}

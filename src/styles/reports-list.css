@@ -1,0 +1,265 @@
+/* ===== Reports List Page ===== */
+.reports-page {
+  display: flex;
+  flex-direction: column;
+  width: 1172px;
+  height: 1024px;
+  gap: 16px;
+  padding: 16px 12px 16px 16px;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  background: var(--Background-Background_White, #FFFFFF);
+  border: 1px solid var(--Border-Card-Secondary, #F2F2F2);
+  box-sizing: border-box;
+}
+
+/* Header */
+.reports-page__header {
+  display: flex;
+  flex-direction: column;
+  width: 1144px;
+  height: 85px;
+  gap: 12px;
+  padding-top: 16px;
+  padding-left: 8px;
+  border-bottom: 1px solid var(--gray-200);
+  box-sizing: border-box;
+}
+
+/* Breadcrumb */
+.reports-page__breadcrumb {
+  display: flex;
+  align-items: center;
+  width: 173px;
+  height: 21px;
+  font-size: 14px;
+  color: var(--gray-500);
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.reports-page__breadcrumb span {
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.reports-page__breadcrumb span:hover {
+  color: var(--purple-600);
+}
+
+.reports-page__breadcrumb span+span {
+  margin-left: 4px;
+}
+
+.reports-page__title {
+  font-family: 'Switzer', sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--gray-900);
+  line-height: 36px;
+  letter-spacing: 0%;
+  text-align: left;
+  vertical-align: middle;
+}
+
+
+
+/* Toolbar */
+.reports-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 1144px;
+  height: 56px;
+  padding-bottom: 12px;
+  box-sizing: border-box;
+}
+
+.reports-tabs {
+  display: flex;
+  gap: 24px;
+}
+
+.reports-tab-btn {
+  padding-bottom: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--gray-500);
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.reports-tab-btn:hover {
+  color: var(--gray-800);
+}
+
+.reports-tab-btn--active {
+  color: var(--purple-600);
+  border-bottom-color: var(--purple-600);
+}
+
+.reports-tab-btn--all {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.reports-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.reports-icon-btn {
+  color: var(--gray-400);
+  padding: 4px;
+  transition: color 0.2s;
+}
+
+.reports-icon-btn:hover {
+  color: var(--gray-600);
+}
+
+/* Search */
+.reports-search {
+  position: relative;
+}
+
+.reports-search__input {
+  border: 1px solid var(--gray-300);
+  border-radius: 8px;
+  padding: 8px 40px 8px 16px;
+  font-size: 14px;
+  width: 224px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.reports-search__input:focus {
+  border-color: var(--purple-400);
+  box-shadow: 0 0 0 1px var(--purple-400);
+}
+
+.reports-search__icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--gray-400);
+}
+
+.reports-divider {
+  border-bottom: 1px solid var(--gray-200);
+}
+
+/* Table */
+.reports-table-wrapper {
+  padding: 0 24px;
+}
+
+.reports-table {
+  width: 100%;
+  text-align: left;
+}
+
+.reports-table th {
+  padding: 16px 0;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--gray-500);
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.reports-table td {
+  padding: 20px 0;
+  font-size: 14px;
+  color: var(--gray-700);
+}
+
+.reports-table tbody tr {
+  border-bottom: 1px solid var(--gray-100);
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.reports-table tbody tr:hover {
+  background: var(--gray-50);
+}
+
+/* Employee cell */
+.reports-employee {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.reports-employee__avatar {
+  width: 32px;
+  height: 32px;
+  background: var(--purple-100);
+  color: var(--purple-700);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.reports-employee__name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--gray-900);
+}
+
+.reports-employee__id {
+  font-size: 12px;
+  color: var(--gray-500);
+}
+
+/* Report name cell */
+.reports-report-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--purple-600);
+}
+
+.reports-report-date {
+  font-size: 12px;
+  color: var(--gray-500);
+}
+
+/* Approver cell */
+.reports-approver {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.reports-approver__avatar {
+  width: 28px;
+  height: 28px;
+  background: var(--purple-50);
+  color: var(--purple-700);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.reports-approver__name {
+  font-size: 14px;
+  color: var(--gray-700);
+}
+
+/* Amount cell */
+.reports-amount {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--gray-900);
+}

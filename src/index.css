@@ -1,0 +1,9 @@
+@import './styles/global.css';
+@import './styles/layout.css';
+@import './styles/sidebar.css';
+@import './styles/button.css';
+@import './styles/badge.css';
+@import './styles/tabs.css';
+@import './styles/reports-list.css';
+@import './styles/report-details.css';
+@import './styles/bill-preview.css';

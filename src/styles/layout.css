@@ -1,0 +1,12 @@
+/* ===== Layout ===== */
+.layout {
+  display: flex;
+  background: var(--gray-50);
+  min-height: 100vh;
+  font-family: var(--font-sans);
+}
+
+.layout__main {
+  flex: 1;
+  overflow-x: hidden;
+}

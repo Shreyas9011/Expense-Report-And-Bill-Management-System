@@ -1,0 +1,54 @@
+/* ===== Button ===== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 24px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 14px;
+  transition: background-color 0.2s, border-color 0.2s;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.btn--primary {
+  background: var(--purple-700);
+  color: #fff;
+  border-color: var(--purple-700);
+}
+
+.btn--primary:hover {
+  background: var(--purple-800);
+  border-color: var(--purple-800);
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--gray-700);
+  border-color: var(--gray-300);
+}
+
+.btn--outline:hover {
+  background: var(--gray-50);
+}
+
+.btn--danger {
+  background: transparent;
+  color: var(--red-500);
+  border-color: var(--red-500);
+}
+
+.btn--danger:hover {
+  background: var(--red-100);
+}
+
+.btn--success {
+  background: transparent;
+  color: var(--green-500);
+  border-color: var(--green-500);
+}
+
+.btn--success:hover {
+  background: var(--green-100);
+}
